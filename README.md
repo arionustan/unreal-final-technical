@@ -19,5 +19,3 @@ Unreal for Software Engineers, Fall 2026 (KBTU GameLab). Unreal Engine 5.6, Blue
 ## How to open
 
 Open `FinalTech.uproject` in Unreal Engine 5.6, agree to rebuild the module if asked, then press Play.
-
-Made with help from Claude (AI assistant).
